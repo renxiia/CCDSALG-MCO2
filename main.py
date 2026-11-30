@@ -11,6 +11,7 @@ from graph import (
 from dfs import Graph as DFSGraph
 from bfs import Graph as BFSGraph
 
+from display import print_node_table
 
 def print_map(grid):
 
@@ -64,7 +65,7 @@ def main():
         )
     )
 
-    print_map(grid)
+    print_node_table(grid)
 
     print("\nADJACENCY LIST\n")
 
