@@ -147,11 +147,3 @@ class Graph:
             self.print_route(route_name, best_route, path_type)
 
             i += 1
-
-if __name__ == "__main__":
-
-    map_layout = generate_map()
-    adjacency = generate_edges(map_layout)
-
-    bfs_graph = Graph(map_layout, adjacency)
-    bfs_graph.run()
