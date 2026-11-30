@@ -21,9 +21,9 @@ This program generates a random 8×12 directed graph map consisting of various t
    - display adjacency list
    - display adjacency matrix
    - use DFS and BFS to find:
-     > route with most Treasure nodes
-     > route with most Mystery nodes
-     > route with least Enemy nodes
-     > route with most Enemy nodes
+     a) route with most Treasure nodes
+     b) route with most Mystery nodes
+     c) route with least Enemy nodes
+     d) route with most Enemy nodes
    - and display the runtime of both algorithms.
 3. Print generated routes and runtime comparison in the console
