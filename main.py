@@ -1,3 +1,5 @@
+import time
+
 from map_generator import (
     generate_map
 )
@@ -85,15 +87,23 @@ def main():
         grid,
         adjacency_list
     )
+    
+    start_time = time.time()
 
     dfs_graph.run()
+
+    print("DFS runtime: %s seconds" % (time.time() - start_time))
 
     bfs_graph = BFSGraph(
         grid,
         adjacency_list
     )
 
+    start_time = time.time()
+    
     bfs_graph.run()
+    
+    print("BFS runtime: %s seconds" % (time.time() - start_time))
 
 
 if __name__ == "__main__":
