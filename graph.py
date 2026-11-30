@@ -39,12 +39,17 @@ def generate_edges(grid):
         for node in current_nodes:
 
             valid_targets = []
+            fallback_targets = []
 
             for target in next_nodes:
 
                 if abs(
                     node.col - target.col
                 ) <= 2:
+
+                    fallback_targets.append(
+                        target
+                    )
 
                     crossing = False
 
@@ -66,6 +71,12 @@ def generate_edges(grid):
                         valid_targets.append(
                             target
                         )
+
+            # Use fallback targets if all
+            # non-crossing targets were filtered
+
+            if not valid_targets:
+                valid_targets = fallback_targets
 
             if not valid_targets:
                 continue
@@ -101,7 +112,6 @@ def get_all_nodes(grid):
 
     for row in grid:
         for node in row:
-
             if node:
                 nodes.append(node)
 
