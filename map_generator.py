@@ -50,12 +50,31 @@ def generate_map():
             count
         )
 
-        for c in cols:
+        special_types = [
+            "Treasure",
+            "Rest",
+            "Merchant"
+        ]
+
+        previous_type = None
+
+        for c in sorted(cols):
+
+            node_type = random_node_type()
+
+            while (
+                node_type == previous_type
+                and node_type in special_types
+            ):
+                node_type = random_node_type()
+
             grid[r][c] = Node(
                 r,
                 c,
-                random_node_type()
+                node_type
             )
+
+            previous_type = node_type
 
     # last row
     last_count = random.randint(3, 5)

@@ -2,9 +2,25 @@ import random
 from collections import defaultdict
 
 
+def intersects(edge1, edge2):
+
+    source1, target1 = edge1
+    source2, target2 = edge2
+
+    return (
+        source1.col < source2.col
+        and target1.col > target2.col
+    ) or (
+        source1.col > source2.col
+        and target1.col < target2.col
+    )
+
+
 def generate_edges(grid):
 
     adjacency_list = defaultdict(list)
+
+    existing_edges = []
 
     rows = len(grid)
 
@@ -30,9 +46,26 @@ def generate_edges(grid):
                     node.col - target.col
                 ) <= 2:
 
-                    valid_targets.append(
+                    crossing = False
+
+                    new_edge = (
+                        node,
                         target
                     )
+
+                    for edge in existing_edges:
+
+                        if intersects(
+                            new_edge,
+                            edge
+                        ):
+                            crossing = True
+                            break
+
+                    if not crossing:
+                        valid_targets.append(
+                            target
+                        )
 
             if not valid_targets:
                 continue
@@ -53,6 +86,10 @@ def generate_edges(grid):
                     node.id
                 ].append(
                     target.id
+                )
+
+                existing_edges.append(
+                    (node, target)
                 )
 
     return adjacency_list
