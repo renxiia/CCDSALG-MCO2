@@ -10,7 +10,9 @@ Lauren Juliana Sison
 
 #  Description
 
-This program generates a random 8×12 directed graph map consisting of various types of nodes (Enemy, Mystery, Treasure, Rest, and Merchant) based on specified spawn rate. The graph follows predefined generation rules and restrictions. The program then represents the graph using both an adjacency list and adjacency matrix.
+This generates a random 8×12 directed graph map consisting of various types of nodes (Enemy, Mystery, Treasure, Rest, and Merchant) based on specified spawn rate. The graph follows predefined generation rules and restrictions. The program then represents the graph using both an adjacency list and adjacency matrix.
+
+It is expected to display the generated map, its adjacency list, its adjacency matrix, and then show routes of different types (most Treasure nodes, most Mystery nodes, least Enemy nodes, most Enemy nodes), their total node counts for each route and compares runtimes.
 
 # Instructions
 
@@ -29,4 +31,5 @@ This program generates a random 8×12 directed graph map consisting of various t
 3. Print generated routes and runtime comparison in the console
 
 # Results and documentation
-Refer to this [Google Docs file](https://docs.google.com/document/d/1--sXeA9lIuIyYF0Lm_ruKCIlo1j4iAqXIQjlHa4AUE4/edit?usp=sharing) for the results and documentation of per-member contribution
+
+Please refer to this [Google Docs file](https://docs.google.com/document/d/1--sXeA9lIuIyYF0Lm_ruKCIlo1j4iAqXIQjlHa4AUE4/edit?usp=sharing) for the results and documentation of per-member contribution.
