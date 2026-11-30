@@ -128,7 +128,7 @@ class Graph:
 
                 i += 1
 
-            print(path_type, "nodes:", node_count)
+            print("Total", path_type, "nodes:", node_count)
 
     def run(self):
         paths = [
