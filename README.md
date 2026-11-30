@@ -27,3 +27,6 @@ This program generates a random 8×12 directed graph map consisting of various t
      - route with most Enemy nodes
    - and display the runtime of both algorithms
 3. Print generated routes and runtime comparison in the console
+
+# Results and documentation
+Refer to this [Google Docs file](https://docs.google.com/document/d/1--sXeA9lIuIyYF0Lm_ruKCIlo1j4iAqXIQjlHa4AUE4/edit?usp=sharing) for the results and documentation of per-member contribution
